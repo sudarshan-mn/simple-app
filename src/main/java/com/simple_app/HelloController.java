@@ -8,6 +8,6 @@ public class HelloController {
 
     @GetMapping("/")
     public String home() {
-        return "Hello from Spring Boot on AWS 🚀";
+        return "Hello from Spring Boot on AWS 🚀 and its upadated now";
     }
 }
